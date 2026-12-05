@@ -1,0 +1,1662 @@
+{
+  "origin_address": "1111 Foothill Blvd, San Luis Obispo, CA 93405",
+  "destination_address": "1 Grand Ave Building 35, San Luis Obispo, CA 93401",
+  "route_inputs": [
+    [
+      35.294112,
+      -120.66486
+    ],
+    [
+      35.30194,
+      -120.66382
+    ]
+  ],
+  "mode": "walking",
+  "route_id": "R007",
+  "neighborhood": "Foothill",
+  "destination_name": "Cal Poly (use Kennedy library)",
+  "spacing_feet": 100,
+  "heading_offset_degrees": 40,
+  "turn_threshold_degrees": 30,
+  "coordinate_order": [
+    "latitude",
+    "longitude"
+  ],
+  "distance_meters": 1128,
+  "duration_seconds": 964.0,
+  "route_points": [
+    [
+      35.294162299999996,
+      -120.66473780000001
+    ],
+    [
+      35.2945078,
+      -120.6649513
+    ],
+    [
+      35.294672999999996,
+      -120.66504789999999
+    ],
+    [
+      35.2947145,
+      -120.664936
+    ],
+    [
+      35.2947674,
+      -120.66482300000001
+    ],
+    [
+      35.2948107,
+      -120.66471070000001
+    ],
+    [
+      35.2948485,
+      -120.66459220000002
+    ],
+    [
+      35.2948723,
+      -120.66452689999998
+    ],
+    [
+      35.2949079,
+      -120.6644286
+    ],
+    [
+      35.2949117,
+      -120.66441879999999
+    ],
+    [
+      35.294952699999996,
+      -120.66430559999999
+    ],
+    [
+      35.2949729,
+      -120.66425119999998
+    ],
+    [
+      35.2950199,
+      -120.66414309999999
+    ],
+    [
+      35.2950562,
+      -120.66404770000001
+    ],
+    [
+      35.2951437,
+      -120.6641279
+    ],
+    [
+      35.2954217,
+      -120.6643666
+    ],
+    [
+      35.295442699999995,
+      -120.6643817
+    ],
+    [
+      35.2956523,
+      -120.66455979999999
+    ],
+    [
+      35.295694999999995,
+      -120.66459350000001
+    ],
+    [
+      35.295869800000006,
+      -120.6647314
+    ],
+    [
+      35.2960326,
+      -120.6648521
+    ],
+    [
+      35.296164999999995,
+      -120.6649421
+    ],
+    [
+      35.2963194,
+      -120.6650289
+    ],
+    [
+      35.2963868,
+      -120.66506799999999
+    ],
+    [
+      35.2965216,
+      -120.6651324
+    ],
+    [
+      35.2967144,
+      -120.6652129
+    ],
+    [
+      35.2968645,
+      -120.6652746
+    ],
+    [
+      35.2969335,
+      -120.6652998
+    ],
+    [
+      35.296959699999995,
+      -120.6653094
+    ],
+    [
+      35.297059399999995,
+      -120.66532280000001
+    ],
+    [
+      35.2971514,
+      -120.66534560000001
+    ],
+    [
+      35.2972423,
+      -120.6653751
+    ],
+    [
+      35.2972834,
+      -120.66539499999999
+    ],
+    [
+      35.2973145,
+      -120.66541
+    ],
+    [
+      35.2973967,
+      -120.66546230000002
+    ],
+    [
+      35.2974477,
+      -120.6654831
+    ],
+    [
+      35.2974591,
+      -120.6654878
+    ],
+    [
+      35.2977822,
+      -120.6655723
+    ],
+    [
+      35.2977995,
+      -120.6655741
+    ],
+    [
+      35.2978743,
+      -120.66558169999999
+    ],
+    [
+      35.297939899999996,
+      -120.6656004
+    ],
+    [
+      35.2979765,
+      -120.66561029999998
+    ],
+    [
+      35.2985033,
+      -120.6657532
+    ],
+    [
+      35.2986715,
+      -120.66579890000001
+    ],
+    [
+      35.2988499,
+      -120.66585930000001
+    ],
+    [
+      35.2989739,
+      -120.6658921
+    ],
+    [
+      35.298980799999995,
+      -120.66589359999998
+    ],
+    [
+      35.2989865,
+      -120.6658938
+    ],
+    [
+      35.298991099999995,
+      -120.665893
+    ],
+    [
+      35.2989955,
+      -120.66589130000001
+    ],
+    [
+      35.298998,
+      -120.66588999999998
+    ],
+    [
+      35.2990012,
+      -120.66588709999999
+    ],
+    [
+      35.2990067,
+      -120.66587949999997
+    ],
+    [
+      35.299022,
+      -120.66582120000001
+    ],
+    [
+      35.299168,
+      -120.6657213
+    ],
+    [
+      35.2993617,
+      -120.6657085
+    ],
+    [
+      35.2994704,
+      -120.66561290000001
+    ],
+    [
+      35.2995239,
+      -120.66556279999999
+    ],
+    [
+      35.29957170000001,
+      -120.6655069
+    ],
+    [
+      35.299607099999996,
+      -120.6654558
+    ],
+    [
+      35.2996708,
+      -120.66534650000001
+    ],
+    [
+      35.2998188,
+      -120.6653178
+    ],
+    [
+      35.299854499999995,
+      -120.665346
+    ],
+    [
+      35.2999082,
+      -120.6653742
+    ],
+    [
+      35.299961499999995,
+      -120.66539729999998
+    ],
+    [
+      35.3000472,
+      -120.66542219999998
+    ],
+    [
+      35.300108699999996,
+      -120.6654172
+    ],
+    [
+      35.3002044,
+      -120.66540379999999
+    ],
+    [
+      35.300308799999996,
+      -120.6653494
+    ],
+    [
+      35.3003891,
+      -120.66527649999999
+    ],
+    [
+      35.300430899999995,
+      -120.665212
+    ],
+    [
+      35.3004952,
+      -120.66511279999999
+    ],
+    [
+      35.300536699999995,
+      -120.6650189
+    ],
+    [
+      35.3006107,
+      -120.66493539999999
+    ],
+    [
+      35.3006589,
+      -120.66489279999999
+    ],
+    [
+      35.3006919,
+      -120.66486889999999
+    ],
+    [
+      35.3007304,
+      -120.6648675
+    ],
+    [
+      35.3007509,
+      -120.66486680000001
+    ],
+    [
+      35.300899,
+      -120.66490979999998
+    ],
+    [
+      35.3009407,
+      -120.66491080000002
+    ],
+    [
+      35.3009748,
+      -120.66488950000002
+    ],
+    [
+      35.3010423,
+      -120.66481970000001
+    ],
+    [
+      35.3010794,
+      -120.66474829999999
+    ],
+    [
+      35.301112599999996,
+      -120.66464859999999
+    ],
+    [
+      35.3011422,
+      -120.66455309999999
+    ],
+    [
+      35.301202499999995,
+      -120.66432429999999
+    ],
+    [
+      35.30124120000001,
+      -120.66433389999999
+    ],
+    [
+      35.3014071,
+      -120.6643751
+    ],
+    [
+      35.301456699999996,
+      -120.66438970000002
+    ],
+    [
+      35.3014858,
+      -120.6643986
+    ],
+    [
+      35.301604499999996,
+      -120.6644354
+    ],
+    [
+      35.3017452,
+      -120.6644793
+    ],
+    [
+      35.30202020000001,
+      -120.6645648
+    ],
+    [
+      35.3020621,
+      -120.66457789999998
+    ],
+    [
+      35.3021071,
+      -120.66450250000001
+    ],
+    [
+      35.3021933,
+      -120.6640053
+    ],
+    [
+      35.302213099999996,
+      -120.66389099999999
+    ]
+  ],
+  "image_points": [
+    [
+      35.294162299999996,
+      -120.66473780000001
+    ],
+    [
+      35.29440704532128,
+      -120.66488903914933
+    ],
+    [
+      35.29465334211069,
+      -120.66503640513251
+    ],
+    [
+      35.294672999999996,
+      -120.66504789999999
+    ],
+    [
+      35.29478691578753,
+      -120.66477238515151
+    ],
+    [
+      35.29489510119883,
+      -120.66446394050995
+    ],
+    [
+      35.29501231761868,
+      -120.66416053947702
+    ],
+    [
+      35.2950562,
+      -120.66404770000001
+    ],
+    [
+      35.29519512857367,
+      -120.6641720582753
+    ],
+    [
+      35.295419605788915,
+      -120.66436480184106
+    ],
+    [
+      35.29564583557598,
+      -120.66455430709009
+    ],
+    [
+      35.295876261945864,
+      -120.66473619088983
+    ],
+    [
+      35.296112506173756,
+      -120.66490641688549
+    ],
+    [
+      35.29635935212045,
+      -120.66505207697195
+    ],
+    [
+      35.2966153638793,
+      -120.66517154933757
+    ],
+    [
+      35.296875196884294,
+      -120.66527850668818
+    ],
+    [
+      35.29714333046924,
+      -120.66534360015977
+    ],
+    [
+      35.29739822511091,
+      -120.66546292200603
+    ],
+    [
+      35.29766441586455,
+      -120.66554149604009
+    ],
+    [
+      35.29793396296493,
+      -120.665598707583
+    ],
+    [
+      35.29820158580169,
+      -120.66567135687369
+    ],
+    [
+      35.29846921826082,
+      -120.66574395497241
+    ],
+    [
+      35.29873600288461,
+      -120.66582073842059
+    ],
+    [
+      35.29900148201628,
+      -120.66588671030478
+    ],
+    [
+      35.299022,
+      -120.66582120000001
+    ],
+    [
+      35.299216972655174,
+      -120.66571806381009
+    ],
+    [
+      35.2993617,
+      -120.6657085
+    ],
+    [
+      35.29946664015722,
+      -120.66561620672466
+    ],
+    [
+      35.299654385584184,
+      -120.66537466476686
+    ],
+    [
+      35.2996708,
+      -120.66534650000001
+    ],
+    [
+      35.2998188,
+      -120.6653178
+    ],
+    [
+      35.29990371952773,
+      -120.6653718471263
+    ],
+    [
+      35.30017128319709,
+      -120.66540843704449
+    ],
+    [
+      35.30040613437878,
+      -120.66525021489397
+    ],
+    [
+      35.300568882025765,
+      -120.66498258649796
+    ],
+    [
+      35.30080974534673,
+      -120.66488388541465
+    ],
+    [
+      35.301049860852686,
+      -120.66480514892503
+    ],
+    [
+      35.30115690732006,
+      -120.66449729511058
+    ],
+    [
+      35.301202499999995,
+      -120.66432429999999
+    ],
+    [
+      35.30132574394398,
+      -120.66435489584383
+    ],
+    [
+      35.30159253516196,
+      -120.66443169059781
+    ],
+    [
+      35.30185820011856,
+      -120.66451443276412
+    ],
+    [
+      35.3020621,
+      -120.66457789999998
+    ],
+    [
+      35.30209972319697,
+      -120.66451486024332
+    ],
+    [
+      35.30216146303558,
+      -120.66418893501982
+    ],
+    [
+      35.302213099999996,
+      -120.66389099999999
+    ]
+  ],
+  "point_metadata": [
+    {
+      "distance_along_route_meters": 0.0,
+      "selection_reason": "origin"
+    },
+    {
+      "distance_along_route_meters": 30.48,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 60.96,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 63.38204969934037,
+      "selection_reason": "turn"
+    },
+    {
+      "distance_along_route_meters": 91.44,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 121.92,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 152.4,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 163.746075029121,
+      "selection_reason": "turn"
+    },
+    {
+      "distance_along_route_meters": 182.88,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 213.35999999999999,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 243.83999999999997,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 274.32,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 304.8,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 335.28000000000003,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 365.76000000000005,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 396.24000000000007,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 426.7200000000001,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 457.2000000000001,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 487.6800000000001,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 518.1600000000001,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 548.6400000000001,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 579.1200000000001,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 609.6000000000001,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 640.0800000000002,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 646.5121571058473,
+      "selection_reason": "turn"
+    },
+    {
+      "distance_along_route_meters": 670.5600000000002,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 686.6763563414443,
+      "selection_reason": "turn"
+    },
+    {
+      "distance_along_route_meters": 701.0400000000002,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 731.5200000000002,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 734.6607618697756,
+      "selection_reason": "turn"
+    },
+    {
+      "distance_along_route_meters": 751.3224633929138,
+      "selection_reason": "turn"
+    },
+    {
+      "distance_along_route_meters": 762.0000000000002,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 792.4800000000002,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 822.9600000000003,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 853.4400000000003,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 883.9200000000003,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 914.4000000000003,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 944.8800000000003,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 961.3774356282953,
+      "selection_reason": "turn"
+    },
+    {
+      "distance_along_route_meters": 975.3600000000004,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 1005.8400000000004,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 1036.3200000000004,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 1059.7127811129774,
+      "selection_reason": "turn"
+    },
+    {
+      "distance_along_route_meters": 1066.8000000000004,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 1097.2800000000004,
+      "selection_reason": "interval"
+    },
+    {
+      "distance_along_route_meters": 1124.9199814280928,
+      "selection_reason": "destination"
+    }
+  ],
+  "elevations_meters": [
+    79.21099853515625,
+    80.33030700683594,
+    79.60721588134766,
+    79.77662658691406,
+    80.43204498291016,
+    81.00959777832031,
+    81.71139526367188,
+    81.62574768066406,
+    82.40546417236328,
+    82.9876937866211,
+    82.77134704589844,
+    83.65489196777344,
+    84.69329071044922,
+    84.82327270507812,
+    84.86165618896484,
+    84.33721160888672,
+    83.60902404785156,
+    84.5348892211914,
+    84.7085952758789,
+    86.4635009765625,
+    86.7572021484375,
+    87.17815399169922,
+    87.15625762939453,
+    86.04328918457031,
+    86.26840209960938,
+    87.23876953125,
+    88.07571411132812,
+    89.161865234375,
+    91.05856323242188,
+    91.07466888427734,
+    91.83644104003906,
+    92.17255401611328,
+    95.0125961303711,
+    96.19606018066406,
+    96.12257385253906,
+    95.211669921875,
+    93.69051361083984,
+    94.15900421142578,
+    94.47596740722656,
+    93.82142639160156,
+    92.21249389648438,
+    91.21602630615234,
+    90.5326919555664,
+    90.41435241699219,
+    90.77658081054688,
+    90.98974609375
+  ],
+  "elevation_resolution_meters": [
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215,
+    9.543951988220215
+  ],
+  "images": [
+    {
+      "point_index": 0,
+      "latitude": 35.294162299999996,
+      "longitude": -120.66473780000001,
+      "route_heading": 333.23535387238144,
+      "camera_heading": 13.235353872381438,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0000_35.294162_-120.664738_heading-13.24_2025-09.jpg"
+      ],
+      "panorama_id": "V5CkQVIv09F3UWKE85m0Lw",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29468441131409,
+      "image_longitude": -120.6647286909585,
+      "image_offset_meters": 58.06209521911072
+    },
+    {
+      "point_index": 1,
+      "latitude": 35.29440704532128,
+      "longitude": -120.66488903914933,
+      "route_heading": 333.23535387238144,
+      "camera_heading": 13.235353872381438,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0001_35.294407_-120.664889_heading-13.24_2025-09.jpg"
+      ],
+      "panorama_id": "va6520TOPxc1K61hoI6LKQ",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29457070909615,
+      "image_longitude": -120.6650348544459,
+      "image_offset_meters": 22.501563543986485
+    },
+    {
+      "point_index": 2,
+      "latitude": 35.29465334211069,
+      "longitude": -120.66503640513251,
+      "route_heading": 334.48652282433414,
+      "camera_heading": 14.486522824334145,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0002_35.294653_-120.665036_heading-14.49_2025-09.jpg"
+      ],
+      "panorama_id": "va6520TOPxc1K61hoI6LKQ",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29457070909615,
+      "image_longitude": -120.6650348544459,
+      "image_offset_meters": 9.189462409612863
+    },
+    {
+      "point_index": 3,
+      "latitude": 35.294672999999996,
+      "longitude": -120.66504789999999,
+      "route_heading": 65.56352480181843,
+      "camera_heading": 105.56352480181843,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0003_35.294673_-120.665048_heading-105.56_2025-09.jpg"
+      ],
+      "panorama_id": "va6520TOPxc1K61hoI6LKQ",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29457070909615,
+      "image_longitude": -120.6650348544459,
+      "image_offset_meters": 11.435700149865665
+    },
+    {
+      "point_index": 4,
+      "latitude": 35.29478691578753,
+      "longitude": -120.66477238515151,
+      "route_heading": 64.71356532712406,
+      "camera_heading": 104.71356532712406,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0004_35.294787_-120.664772_heading-104.71_2025-09.jpg"
+      ],
+      "panorama_id": "AlyEVh3e327fwmaPQkFO7Q",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29473356908318,
+      "image_longitude": -120.6648611074166,
+      "image_offset_meters": 10.00119019416578
+    },
+    {
+      "point_index": 5,
+      "latitude": 35.29489510119883,
+      "longitude": -120.66446394050995,
+      "route_heading": 66.07231565746243,
+      "camera_heading": 106.07231565746243,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0005_35.294895_-120.664464_heading-106.07_2025-09.jpg"
+      ],
+      "panorama_id": "BVhH-SDNo5jNJBrYj2oNDg",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29480208741173,
+      "image_longitude": -120.6644140148393,
+      "image_offset_meters": 11.29165652595721
+    },
+    {
+      "point_index": 6,
+      "latitude": 35.29501231761868,
+      "longitude": -120.66416053947702,
+      "route_heading": 61.95578252572695,
+      "camera_heading": 101.95578252572696,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0006_35.295012_-120.664161_heading-101.96_2025-09.jpg"
+      ],
+      "panorama_id": "jwJmXz4Q_DQxf263WWAHsg",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29492075583489,
+      "image_longitude": -120.6640971441411,
+      "image_offset_meters": 11.694450687542979
+    },
+    {
+      "point_index": 7,
+      "latitude": 35.2950562,
+      "longitude": -120.66404770000001,
+      "route_heading": 323.2000925443803,
+      "camera_heading": 3.200092544380311,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0007_35.295056_-120.664048_heading-3.20_2025-09.jpg"
+      ],
+      "panorama_id": "_86Fi-96Tf6p46wF3h-n_w",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29495909785255,
+      "image_longitude": -120.6639964052415,
+      "image_offset_meters": 11.75811220353021
+    },
+    {
+      "point_index": 8,
+      "latitude": 35.29519512857367,
+      "longitude": -120.6641720582753,
+      "route_heading": 324.9771594638873,
+      "camera_heading": 4.97715946388729,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0008_35.295195_-120.664172_heading-4.98_2025-09.jpg"
+      ],
+      "panorama_id": "75lFeHFHvkWx-r2Kosle7w",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29524457241769,
+      "image_longitude": -120.6640301896376,
+      "image_offset_meters": 14.000113322356173
+    },
+    {
+      "point_index": 9,
+      "latitude": 35.295419605788915,
+      "longitude": -120.66436480184106,
+      "route_heading": 324.9771594638873,
+      "camera_heading": 4.97715946388729,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0009_35.295420_-120.664365_heading-4.98_2025-09.jpg"
+      ],
+      "panorama_id": "497iwj_XXvp3_qyzzkP-Ug",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29547913287743,
+      "image_longitude": -120.6642373711508,
+      "image_offset_meters": 13.325278922747694
+    },
+    {
+      "point_index": 10,
+      "latitude": 35.29564583557598,
+      "longitude": -120.66455430709009,
+      "route_heading": 325.2579122886739,
+      "camera_heading": 5.257912288673879,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0010_35.295646_-120.664554_heading-5.26_2025-09.jpg"
+      ],
+      "panorama_id": "kutLegvCfMC7C8FN2zzfRw",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29571330485361,
+      "image_longitude": -120.6644236674927,
+      "image_offset_meters": 14.030474043772971
+    },
+    {
+      "point_index": 11,
+      "latitude": 35.295876261945864,
+      "longitude": -120.66473619088983,
+      "route_heading": 328.82126992330194,
+      "camera_heading": 8.82126992330194,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0011_35.295876_-120.664736_heading-8.82_2025-09.jpg"
+      ],
+      "panorama_id": "JxW4IJ2xFdQQ61z7mKJ-0w",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29594336598878,
+      "image_longitude": -120.664603206711,
+      "image_offset_meters": 14.189311134191584
+    },
+    {
+      "point_index": 12,
+      "latitude": 35.296112506173756,
+      "longitude": -120.66490641688549,
+      "route_heading": 330.97837902075804,
+      "camera_heading": 10.978379020758041,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0012_35.296113_-120.664906_heading-10.98_2025-09.jpg"
+      ],
+      "panorama_id": "pXOcWxu3lscAGmVPOtExxw",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29615339246525,
+      "image_longitude": -120.6647669504664,
+      "image_offset_meters": 13.448989373660106
+    },
+    {
+      "point_index": 13,
+      "latitude": 35.29635935212045,
+      "longitude": -120.66505207697195,
+      "route_heading": 334.663485479229,
+      "camera_heading": 14.663485479228996,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0013_35.296359_-120.665052_heading-14.66_2020-12.jpg"
+      ],
+      "panorama_id": "q41l2dHj00RPWR1Bhhdy5g",
+      "capture_date": "2020-12",
+      "image_latitude": 35.29641188856941,
+      "image_longitude": -120.6649452606795,
+      "image_offset_meters": 11.31819011910716
+    },
+    {
+      "point_index": 14,
+      "latitude": 35.2966153638793,
+      "longitude": -120.66517154933757,
+      "route_heading": 341.1820894877843,
+      "camera_heading": 21.18208948778431,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0014_35.296615_-120.665172_heading-21.18_2025-09.jpg"
+      ],
+      "panorama_id": "MqG3b3hcuJwmpJkL-T-5UA",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29666250715805,
+      "image_longitude": -120.6650713588417,
+      "image_offset_meters": 10.495573443846995
+    },
+    {
+      "point_index": 15,
+      "latitude": 35.296875196884294,
+      "longitude": -120.66527850668818,
+      "route_heading": 343.40179026805265,
+      "camera_heading": 23.40179026805265,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0015_35.296875_-120.665279_heading-23.40_2025-09.jpg"
+      ],
+      "panorama_id": "R2KuaBXFOBVYPlPC25MHcg",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29693228915228,
+      "image_longitude": -120.6651807842146,
+      "image_offset_meters": 10.9066851224975
+    },
+    {
+      "point_index": 16,
+      "latitude": 35.29714333046924,
+      "longitude": -120.66534360015977,
+      "route_heading": 348.5652118386532,
+      "camera_heading": 28.565211838653227,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0016_35.297143_-120.665344_heading-28.57_2025-09.jpg"
+      ],
+      "panorama_id": "EgvjXzDFW8IASZY99QigCw",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29719753280639,
+      "image_longitude": -120.6652722205798,
+      "image_offset_meters": 8.848111053800164
+    },
+    {
+      "point_index": 17,
+      "latitude": 35.29739822511091,
+      "longitude": -120.66546292200603,
+      "route_heading": 341.58912213818076,
+      "camera_heading": 21.589122138180755,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0017_35.297398_-120.665463_heading-21.59_2025-09.jpg"
+      ],
+      "panorama_id": "I91OvAVQDn3mijESqcvrJA",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29746709016079,
+      "image_longitude": -120.665350669769,
+      "image_offset_meters": 12.744294599370084
+    },
+    {
+      "point_index": 18,
+      "latitude": 35.29766441586455,
+      "longitude": -120.66554149604009,
+      "route_heading": 347.9510628386128,
+      "camera_heading": 27.951062838612813,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0018_35.297664_-120.665541_heading-27.95_2025-09.jpg"
+      ],
+      "panorama_id": "CyIith1E3789hB2z9nD4Ng",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29764614501341,
+      "image_longitude": -120.6654068302323,
+      "image_offset_meters": 12.389055734679136
+    },
+    {
+      "point_index": 19,
+      "latitude": 35.29793396296493,
+      "longitude": -120.665598707583,
+      "route_heading": 346.9028477933958,
+      "camera_heading": 26.90284779339578,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0019_35.297934_-120.665599_heading-26.90_2025-09.jpg"
+      ],
+      "panorama_id": "F6aeK8C3uIuNJGFD2o_S1g",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29791316510703,
+      "image_longitude": -120.6654905443763,
+      "image_offset_meters": 10.08485640635832
+    },
+    {
+      "point_index": 20,
+      "latitude": 35.29820158580169,
+      "longitude": -120.66567135687369,
+      "route_heading": 347.5166445993258,
+      "camera_heading": 27.516644599325787,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0020_35.298202_-120.665671_heading-27.52_2025-09.jpg"
+      ],
+      "panorama_id": "NvlCcgdoY3xdjXUdcmaApw",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29817985343632,
+      "image_longitude": -120.6655740829632,
+      "image_offset_meters": 9.152627857191831
+    },
+    {
+      "point_index": 21,
+      "latitude": 35.29846921826082,
+      "longitude": -120.66574395497241,
+      "route_heading": 347.5166445993258,
+      "camera_heading": 27.516644599325787,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0021_35.298469_-120.665744_heading-27.52_2020-12.jpg"
+      ],
+      "panorama_id": "PbbO3YEGpPDUr-lXM97EYQ",
+      "capture_date": "2020-12",
+      "image_latitude": 35.29849440461511,
+      "image_longitude": -120.665796267254,
+      "image_offset_meters": 5.511957209517857
+    },
+    {
+      "point_index": 22,
+      "latitude": 35.29873600288461,
+      "longitude": -120.66582073842059,
+      "route_heading": 344.5534837036961,
+      "camera_heading": 24.553483703696088,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0022_35.298736_-120.665821_heading-24.55_2025-09.jpg"
+      ],
+      "panorama_id": "cPxFyndvUO0tSxHveiZZVA",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29878819439101,
+      "image_longitude": -120.6657557265478,
+      "image_offset_meters": 8.275826368767547
+    },
+    {
+      "point_index": 23,
+      "latitude": 35.29900148201628,
+      "longitude": -120.66588671030478,
+      "route_heading": 48.43635383688158,
+      "camera_heading": 88.43635383688158,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0023_35.299001_-120.665887_heading-88.44_2025-09.jpg"
+      ],
+      "panorama_id": "7MO6mv2h08sPwkKrOW17EA",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29905707199946,
+      "image_longitude": -120.6658325081772,
+      "image_offset_meters": 7.899666411052247
+    },
+    {
+      "point_index": 24,
+      "latitude": 35.299022,
+      "longitude": -120.66582120000001,
+      "route_heading": 29.18095354934949,
+      "camera_heading": 69.18095354934948,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0024_35.299022_-120.665821_heading-69.18_2025-09.jpg"
+      ],
+      "panorama_id": "7MO6mv2h08sPwkKrOW17EA",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29905707199946,
+      "image_longitude": -120.6658325081772,
+      "image_offset_meters": 4.03259982678116
+    },
+    {
+      "point_index": 25,
+      "latitude": 35.299216972655174,
+      "longitude": -120.66571806381009,
+      "route_heading": 3.087089664118121,
+      "camera_heading": 43.087089664118125,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0025_35.299217_-120.665718_heading-43.09_2025-09.jpg"
+      ],
+      "panorama_id": "SUQZ6ZXuO1t-InDox4TEfA",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29914608367491,
+      "image_longitude": -120.6658612025569,
+      "image_offset_meters": 15.19457439246702
+    },
+    {
+      "point_index": 26,
+      "latitude": 35.2993617,
+      "longitude": -120.6657085,
+      "route_heading": 35.67022062070323,
+      "camera_heading": 75.67022062070323,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0026_35.299362_-120.665708_heading-75.67_2025-09.jpg"
+      ],
+      "panorama_id": "ty9_F1I9HczSUFv_PSLNQg",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29932880950896,
+      "image_longitude": -120.6659180647947,
+      "image_offset_meters": 19.36671868408936
+    },
+    {
+      "point_index": 27,
+      "latitude": 35.29946664015722,
+      "longitude": -120.66561620672466,
+      "route_heading": 35.67022062070323,
+      "camera_heading": 75.67022062070323,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0027_35.299467_-120.665616_heading-75.67_2025-09.jpg"
+      ],
+      "panorama_id": "uTObZkYFbWOMzwTJUgNJfg",
+      "capture_date": "2025-09",
+      "image_latitude": 35.29941958008866,
+      "image_longitude": -120.6659453551496,
+      "image_offset_meters": 30.32547657507455
+    },
+    {
+      "point_index": 28,
+      "latitude": 35.299654385584184,
+      "longitude": -120.66537466476686,
+      "route_heading": 54.4696541364135,
+      "camera_heading": 94.46965413641351,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0028_35.299654_-120.665375_heading-94.47_2017-06.jpg"
+      ],
+      "panorama_id": "CAoSF0NJSE0wb2dLRUlDQWdJQ0VfWURSOWdF",
+      "capture_date": "2017-06",
+      "image_latitude": 35.29972301873,
+      "image_longitude": -120.6654649211851,
+      "image_offset_meters": 11.195191122172444
+    },
+    {
+      "point_index": 29,
+      "latitude": 35.2996708,
+      "longitude": -120.66534650000001,
+      "route_heading": 8.993316655774844,
+      "camera_heading": 48.99331665577485,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0029_35.299671_-120.665347_heading-48.99_2017-06.jpg"
+      ],
+      "panorama_id": "CAoSF0NJSE0wb2dLRUlDQWdJQ0VfWURSOWdF",
+      "capture_date": "2017-06",
+      "image_latitude": 35.29972301873,
+      "image_longitude": -120.6654649211851,
+      "image_offset_meters": 12.2151213892974
+    },
+    {
+      "point_index": 30,
+      "latitude": 35.2998188,
+      "longitude": -120.6653178,
+      "route_heading": 327.19088467215136,
+      "camera_heading": 7.1908846721513555,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0030_35.299819_-120.665318_heading-7.19_2017-06.jpg"
+      ],
+      "panorama_id": "CAoSF0NJSE0wb2dLRUlDQWdJQ0VfWURSOWdF",
+      "capture_date": "2017-06",
+      "image_latitude": 35.29972301873,
+      "image_longitude": -120.6654649211851,
+      "image_offset_meters": 17.078930675293808
+    },
+    {
+      "point_index": 31,
+      "latitude": 35.29990371952773,
+      "longitude": -120.6653718471263,
+      "route_heading": 336.80067121344274,
+      "camera_heading": 16.80067121344274,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0031_35.299904_-120.665372_heading-16.80_2017-06.jpg"
+      ],
+      "panorama_id": "CAoSF0NJSE0wb2dLRUlDQWdJQ0VfWURSOWdF",
+      "capture_date": "2017-06",
+      "image_latitude": 35.29972301873,
+      "image_longitude": -120.6654649211851,
+      "image_offset_meters": 21.796197039610046
+    },
+    {
+      "point_index": 32,
+      "latitude": 35.30017128319709,
+      "longitude": -120.66540843704449,
+      "route_heading": 6.519253989139163,
+      "camera_heading": 46.519253989139166,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0032_35.300171_-120.665408_heading-46.52_2017-06.jpg"
+      ],
+      "panorama_id": "CAoSF0NJSE0wb2dLRUlDQWdJQ0VfWURSOWdF",
+      "capture_date": "2017-06",
+      "image_latitude": 35.29972301873,
+      "image_longitude": -120.6654649211851,
+      "image_offset_meters": 50.10768361080542
+    },
+    {
+      "point_index": 33,
+      "latitude": 35.30040613437878,
+      "longitude": -120.66525021489397,
+      "route_heading": 51.548164971891254,
+      "camera_heading": 91.54816497189125,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0033_35.300406_-120.665250_heading-91.55_2017-06.jpg"
+      ],
+      "panorama_id": "CAoSF0NJSE0wb2dLRUlDQWdJQ0VfWUMxekFF",
+      "capture_date": "2017-06",
+      "image_latitude": 35.30014131366204,
+      "image_longitude": -120.664691308951,
+      "image_offset_meters": 58.64906366293295
+    },
+    {
+      "point_index": 34,
+      "latitude": 35.300568882025765,
+      "longitude": -120.66498258649796,
+      "route_heading": 42.64211724041186,
+      "camera_heading": 82.64211724041186,
+      "pitch": -5,
+      "status": "unavailable",
+      "image_filenames": []
+    },
+    {
+      "point_index": 35,
+      "latitude": 35.30080974534673,
+      "longitude": -120.66488388541465,
+      "route_heading": 346.66916488640925,
+      "camera_heading": 26.66916488640925,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0035_35.300810_-120.664884_heading-26.67_2017-01.jpg"
+      ],
+      "panorama_id": "CAoSFkNJSE0wb2dLRUlDQWdJRDRyTGUzWUE.",
+      "capture_date": "2017-01",
+      "image_latitude": 35.30089031208239,
+      "image_longitude": -120.6644092762637,
+      "image_offset_meters": 43.99238492246764
+    },
+    {
+      "point_index": 36,
+      "latitude": 35.301049860852686,
+      "longitude": -120.66480514892503,
+      "route_heading": 57.51607837671361,
+      "camera_heading": 97.51607837671361,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0036_35.301050_-120.664805_heading-97.52_2017-01.jpg"
+      ],
+      "panorama_id": "CAoSFkNJSE0wb2dLRUlDQWdJRDRyTGUzWUE.",
+      "capture_date": "2017-01",
+      "image_latitude": 35.30089031208239,
+      "image_longitude": -120.6644092762637,
+      "image_offset_meters": 40.067004048771096
+    },
+    {
+      "point_index": 37,
+      "latitude": 35.30115690732006,
+      "longitude": -120.66449729511058,
+      "route_heading": 72.10327081146012,
+      "camera_heading": 112.10327081146012,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0037_35.301157_-120.664497_heading-112.10_2017-01.jpg"
+      ],
+      "panorama_id": "CAoSFkNJSE0wb2dLRUlDQWdJRDRyTGUzWUE.",
+      "capture_date": "2017-01",
+      "image_latitude": 35.30089031208239,
+      "image_longitude": -120.6644092762637,
+      "image_offset_meters": 30.701367961577997
+    },
+    {
+      "point_index": 38,
+      "latitude": 35.301202499999995,
+      "longitude": -120.66432429999999,
+      "route_heading": 348.5551761762095,
+      "camera_heading": 28.5551761762095,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0038_35.301202_-120.664324_heading-28.56_2017-01.jpg"
+      ],
+      "panorama_id": "CAoSFkNJSE0wb2dLRUlDQWdJRDRyTGUzWUE.",
+      "capture_date": "2017-01",
+      "image_latitude": 35.30089031208239,
+      "image_longitude": -120.6644092762637,
+      "image_offset_meters": 35.55999128881771
+    },
+    {
+      "point_index": 39,
+      "latitude": 35.30132574394398,
+      "longitude": -120.66435489584383,
+      "route_heading": 348.5426063629256,
+      "camera_heading": 28.542606362925596,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0039_35.301326_-120.664355_heading-28.54_2017-01.jpg"
+      ],
+      "panorama_id": "CAoSFkNJSE0wb2dLRUlDQWdJRDRyTGUzWUE.",
+      "capture_date": "2017-01",
+      "image_latitude": 35.30089031208239,
+      "image_longitude": -120.6644092762637,
+      "image_offset_meters": 48.66872944764805
+    },
+    {
+      "point_index": 40,
+      "latitude": 35.30159253516196,
+      "longitude": -120.66443169059781,
+      "route_heading": 345.80111196651734,
+      "camera_heading": 25.80111196651734,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0040_35.301593_-120.664432_heading-25.80_2019-05.jpg"
+      ],
+      "panorama_id": "jhJnDlydD98jCPiZNrk2pg",
+      "capture_date": "2019-05",
+      "image_latitude": 35.30174875812732,
+      "image_longitude": -120.6628826558553,
+      "image_offset_meters": 141.6420063220776
+    },
+    {
+      "point_index": 41,
+      "latitude": 35.30185820011856,
+      "longitude": -120.66451443276412,
+      "route_heading": 345.7623486306068,
+      "camera_heading": 25.762348630606823,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0041_35.301858_-120.664514_heading-25.76_2016-02.jpg"
+      ],
+      "panorama_id": "CAoSFkNJSE0wb2dLRUlDQWdJRDQyclNOY0E.",
+      "capture_date": "2016-02",
+      "image_latitude": 35.30204878869186,
+      "image_longitude": -120.6645206327427,
+      "image_offset_meters": 21.19997908238694
+    },
+    {
+      "point_index": 42,
+      "latitude": 35.3020621,
+      "longitude": -120.66457789999998,
+      "route_heading": 53.82238834635742,
+      "camera_heading": 93.82238834635743,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0042_35.302062_-120.664578_heading-93.82_2016-02.jpg"
+      ],
+      "panorama_id": "CAoSFkNJSE0wb2dLRUlDQWdJRDQyclNOY0E.",
+      "capture_date": "2016-02",
+      "image_latitude": 35.30204878869186,
+      "image_longitude": -120.6645206327427,
+      "image_offset_meters": 5.403574073260467
+    },
+    {
+      "point_index": 43,
+      "latitude": 35.30209972319697,
+      "longitude": -120.66451486024332,
+      "route_heading": 53.82238834635742,
+      "camera_heading": 93.82238834635743,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0043_35.302100_-120.664515_heading-93.82_2016-02.jpg"
+      ],
+      "panorama_id": "CAoSFkNJSE0wb2dLRUlDQWdJRDQyclNOY0E.",
+      "capture_date": "2016-02",
+      "image_latitude": 35.30204878869186,
+      "image_longitude": -120.6645206327427,
+      "image_offset_meters": 5.6878404598086325
+    },
+    {
+      "point_index": 44,
+      "latitude": 35.30216146303558,
+      "longitude": -120.66418893501982,
+      "route_heading": 78.00656775905655,
+      "camera_heading": 118.00656775905655,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0044_35.302161_-120.664189_heading-118.01_2016-02.jpg"
+      ],
+      "panorama_id": "CAoSFkNJSE0wb2dLRUlDQWdJRDQyclNOY0E.",
+      "capture_date": "2016-02",
+      "image_latitude": 35.30204878869186,
+      "image_longitude": -120.6645206327427,
+      "image_offset_meters": 32.60427276492309
+    },
+    {
+      "point_index": 45,
+      "latitude": 35.302213099999996,
+      "longitude": -120.66389099999999,
+      "route_heading": 78.01624545682074,
+      "camera_heading": 118.01624545682074,
+      "pitch": -5,
+      "status": "saved",
+      "image_filenames": [
+        "0045_35.302213_-120.663891_heading-118.02_2019-10.jpg"
+      ],
+      "panorama_id": "CAoSF0NJSE0wb2dLRUlDQWdJQ01oT0N2akFF",
+      "capture_date": "2019-10",
+      "image_latitude": 35.3019244969025,
+      "image_longitude": -120.663826079096,
+      "image_offset_meters": 32.62755271046019
+    }
+  ]
+}

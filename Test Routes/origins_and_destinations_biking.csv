@@ -2,7 +2,6 @@ route_id,neighborhood,origin,origin_latitude,origin_longitude,destination_name,d
 R001,Airport District,"499 Poinsettia St, San Luis Obispo, CA 93401",35.24633522341904,-120.63678735163619,SLO Public Market,"3845 S Higuera St, San Luis Obispo, CA 93401",35.24805164402505,-120.6724135630736,Biking
 R002,Airport District,"4002 Poinsettia St, San Luis Obispo, CA 93401",35.24946554206658,-120.64014570006225,Sinsheimer Park,"900 Southwood Dr, San Luis Obispo, CA 93401",35.26806783210321,-120.64698961538573,Biking
 R003,Airport District,"450 Crestmont Dr, San Luis Obispo, CA 93401",35.22616318395355,-120.63032145773877,SLO County Airport,"975 Airport Dr, San Luis Obispo, CA 93401",35.23777144774089,-120.64197991353076,Biking
-R004,Downtown SLO,"1137 Peach St, San Luis Obispo, CA 93401",35.28552275563669,-120.66133037122586,Cal Poly Kennedy Library,"1 Grand Ave Building 35, San Luis Obispo, CA 93401",35.30208488780486,-120.6638673153937,Biking
 R005,Downtown SLO,"1110 Buchon St, San Luis Obispo, CA 93401",35.279439344146134,-120.65653730004786,California Fresh Market,"771 Foothill Blvd, San Luis Obispo, CA 93405",35.29893806173143,-120.67283600208307,Biking
 R006,Downtown SLO,"1313 Peach St #2, San Luis Obispo, CA 93401",35.28682569516965,-120.65882542887464,Sinsheimer Park,"900 Southwood Dr, San Luis Obispo, CA 93401",35.26806783210321,-120.64698961538573,Biking
 R007,Foothill,"1111 Foothill Blvd, San Luis Obispo, CA 93405",35.294444020482906,-120.66521742889222,Mission Plaza,"989 Chorro St, San Luis Obispo, CA 93401",35.280633024537856,-120.66387550005712,Biking

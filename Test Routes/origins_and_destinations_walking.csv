@@ -2,7 +2,6 @@ route_id,neighborhood,origin,origin_latitude,origin_longitude,destination_name,d
 R001,Airport District,"4299 Poinsettia St, San Luis Obispo, CA 93401",35.245798,-120.637092,SLO County Airport,"975 Airport Dr, San Luis Obispo, CA 93401",35.238287,-120.637968,Walking
 R002,Airport District,"4002 Poinsettia St, San Luis Obispo, CA 93401",35.2451,-120.6376,Rod & Hammer Rock,"855 Aerovista Pl, San Luis Obispo, CA 93401",35.2421,-120.641,Walking
 R003,Airport District,"450 Crestmont Dr, San Luis Obispo, CA 93401",35.22599,-120.630304,Tolosa Winery,"4910 Edna Rd, San Luis Obispo, CA 93401",35.230846,-120.62488,Walking
-R004,Downtown SLO,"1137 Peach St, San Luis Obispo, CA 93401",35.285348,-120.661341,Mission Plaza,"989 Chorro St, San Luis Obispo, CA 93401",35.2805,-120.6637,Walking
 R005,Downtown SLO,"1110 Buchon St, San Luis Obispo, CA 93401",35.2806,-120.6537,Downtown SLO Farmers Market (downtown in general),"Higuera St, San Luis Obispo, CA 93401",35.2793,-120.6633,Walking
 R006,Downtown SLO,"1313 Peach St #2, San Luis Obispo, CA 93401",35.2865,-120.6599,Fremont Theatre,"1035 Monterey St, San Luis Obispo, CA 93401",35.2819,-120.661,Walking
 R007,Foothill,"1111 Foothill Blvd, San Luis Obispo, CA 93405",35.294112,-120.66486,Cal Poly (use Kennedy library),"1 Grand Ave Building 35, San Luis Obispo, CA 93401",35.30194,-120.66382,Walking

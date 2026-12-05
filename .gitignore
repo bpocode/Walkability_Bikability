@@ -17,3 +17,17 @@ venv/
 /route_images/
 /walking_routes_map.html
 /biking_routes_map.html
+
+# Nonessential archives, research artifacts, and generated model output
+/Old/
+/Annotation Sample/
+/Model Results/
+/Lit Reviw/
+/San Diego /
+/Model_Testing.ipynb
+/Model_Testing_Parameters.md
+/create_annotation_sample.py
+/Walkability_Bikability_Progress_Checkin.pptx
+/Dashboard_Demo_25s.mov
+/Screen Recording*.mov
+/Test Routes/**/*.pdf
