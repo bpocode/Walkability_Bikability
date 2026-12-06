@@ -258,16 +258,31 @@ st.title("Walkability & Bikability")
 last_update, current_status, next_milestone = st.columns(3)
 with last_update:
     st.subheader("Last update")
-    st.write("The dashboard now uses the updated collection workflow to display route distances, street-level photos, and elevation profiles.")
+    st.markdown(
+        "**Completed:**\n\n"
+        "- Added the San Diego routes provided by SDSU to the project dashboard.\n"
+        "- Reviewed several aerial imagery sources that could help estimate sidewalk "
+        "and bike-path widths in San Luis Obispo and San Diego.\n"
+        "- Began reviewing the SDSU place-type dataset to understand how it could "
+        "support comparisons across different geographic areas."
+    )
 with current_status:
     st.subheader("Current status")
-    st.write("Exploring vision-language models (VLMs) to identify features in street-level photos.")
+    st.markdown(
+        "**Aerial imagery options being considered:**\n\n"
+        "- [California statewide imagery](https://lab.data.ca.gov/dataset/hexagon-hxgn-imagery-extents-california)\n"
+        "- [SANDAG imagery](https://www.sandag.org/data-and-research/geographic-information-systems)\n"
+        "- [SLO County imagery](https://www.slocounty.ca.gov/departments/information-technology/services/gis-services/gis-aerial-imagery)\n"
+        "- [USDA NAIP imagery](https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer)"
+    )
 with next_milestone:
     st.subheader("Next milestone")
     st.markdown(
-        "- Compare candidate VLMs on a sample of route photos and select one for the project.\n"
-        "- Test whether computer vision or a VLM can flag photos where the path is blocked "
-        "or obscured, and estimate how much of the path is visible."
+        "**Next steps:**\n\n"
+        "- Continue evaluating the available aerial imagery sources.\n"
+        "- Test vision-language models on our images.\n"
+        "- Begin annotating the image dataset.\n"
+        "- Continue exploring how the SDSU datasets can support the project's analysis."
     )
 
 with st.expander("Route & image collection parameters", expanded=True):
