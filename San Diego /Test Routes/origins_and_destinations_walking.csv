@@ -1,0 +1,25 @@
+route_id,neighborhood,origin,destination_name,destination,distance_miles,origin_function,origin_place_type,origin_score,destination_place_type,destination_score
+SD001,College Area,"4798 Soria Dr, San Diego, CA 92115",University (SDSU),"5500 Campanile Dr, San Diego, CA 92182",0.7,Residential Neighborhood,Compact Suburban,87.0,Employment Centers / Special Districts,74.0
+SD002,College Area,"5041 54th St, San Diego, CA 92115",University (SDSU),"5500 Campanile Dr, San Diego, CA 92182",0.6,Residential Neighborhood,Compact Suburban,59.0,Employment Centers / Special Districts,74.0
+SD003,College Area,"7029-31 Mohawk St, San Diego, CA 19115",Shopping Center,"6695 El Cajon Blvd, San Diego, CA 92115",0.5,Residential Neighborhood,Compact Suburban,88.0,Compact Suburban,91.0
+SD004,Mid-City: Eastern Area,"4905 Catoctin Dr, San Diego, CA 92115",Shopping Center,"Campus Plaza, 6155 El Cajon Blvd, San Diego, CA 92115",0.6,Apartment Complex,Compact Suburban,90.0,Compact Suburban,93.0
+SD005,Mid-City: Eastern Area,"3508 College Ave, San Diego, CA 92115",Park,"6350 College Grove Dr, San Diego, CA 92115",0.7,Residential Neighborhood,Suburban,73.0,Suburban,49.0
+SD006,Mid-City: Eastern Area,"4727 63rd St, San Diego, CA 92115",Elementary School,"6506 Solita Ave, San Diego, CA 92115",0.5,Single Family Home Neighborhood,Compact Suburban,92.0,Compact Suburban,84.0
+SD007,Mid-City: City Heights,"5260 Rex Ave, San Diego, CA 92105",Community Farm,"5326 Chollas Pkwy N, San Diego, CA 92105",0.5,Residential Neighborhood,Suburban,79.0,Suburban,70.0
+SD008,Mid-City: City Heights,"3217 42nd St, San Diego, CA 92105",Elementary School,"2807 Fairmount Ave, San Diego, CA 92105",0.6,Residential Neighborhood,Compact Suburban,54.0,Compact Suburban,65.0
+SD009,Mid-City: City Heights,"4060 Marlborough Ave, San Diego, CA 92105",Library,"3795 Fairmount Ave, San Diego, CA 92105",0.6,Residential Neighborhood,Urban Places,93.0,Urban Places,94.0
+SD010,North Park,"2828 University Ave, San Diego, CA 92104",Commercial,"3077 University Ave, San Diego, CA 92104",0.4,Mixed Use Residential / Commercial,Urban Places,98.0,Urban Places,98.0
+SD011,North Park,"3911 Park Blvd, San Diego, CA 92103",Grocery Store,"4175 Park Blvd, San Diego, CA 92103",0.4,Apartment Complex / Bus Station,Urban Places,94.0,Urban Places,94.0
+SD012,North Park,"1810 El Cajon Blvd, San Diego, CA 92104",Park,"North Pk Community Pk, Howard Ave, San Diego, CA 92104",0.7,Apartment Complex,Urban Places,95.0,Urban Places,95.0
+SD013,Pacific Beach,"3940 Ingraham St, San Diego, CA 92109",Park,"Crown Point Park, Crown Point Dr, San Diego, CA 92109",0.5,Apartment Complex,Urban Places,79.0,Urban Places,67.0
+SD014,Pacific Beach,"834-40 Felspar St, San Diego, CA 92109",Restaurant,"1422 Garnet Ave, San Diego, CA 92109",0.7,Residential Neighborhood,Urban Places,93.0,Urban Places,97.0
+SD015,Pacific Beach,"5163 Foothill Blvd, San Diego, CA 92109",Grocery Store,"730 Turquoise St, San Diego, CA 92109",0.7,Residential Neighborhood,Suburban,39.0,Urban Places,82.0
+SD016,Downtown,"750 Front St, San Diego, CA 92101",Stadium (Petco Park),"100 Park Blvd, San Diego, CA 92101-7405",0.7,Condominum,Urban Centers,96.0,Urban Centers,96.0
+SD017,Downtown,"Santa Fe Depot, San Diego, CA 92101",Commercial,"1055 Fifth Ave, San Diego, CA 92101",0.7,Transit Center,Urban Centers,97.0,Urban Centers,100.0
+SD018,Downtown,"1215 Pacific Hwy, San Diego, CA 92101",Restaurants,"1747 India St, San Diego, CA 92101",0.6,Apartment Complex,Urban Centers,95.0,Urban centeres,99.0
+SD019,La Jolla,"8901 Gilman Dr, La Jolla, CA 92037",University (UCSD),"9435 Gilman Dr, La Jolla, CA 92093",0.7,Apartment Complex,Employmnet Centers / Special Districts,66.0,Employment Centers / Special Districts,63.0
+SD020,La Jolla,"1686 Nautilus St, La Jolla, CA 92037",School,"6510 La Jolla Scenic S Dr, La Jolla, CA 92037",0.7,Residential Neighborhood,Suburban,9.0,Suburban,27.0
+SD021,La Jolla,"8067 Calle Del Cielo, La Jolla, CA 92037",Beach,"8300 Camino Del Oro, Kellogg Park, La Jolla, CA 92037",0.6,Residential Neighborhood,Suburban,56.0,Suburban,61.0
+SD022,Encanto,"1622 Klauber Ave, San Diego, CA 92114",School,"822 65th St, San Diego, CA 92114",0.7,Residential Neighborhood,Suburban,33.0,Suburban,56.0
+SD023,Encanto,"6249 Akins Ave, San Diego, CA 92114",Residential Neighborhood,"5711 Market St, San Diego, CA 92114",0.7,Light Rail Station,Suburban,68.0,Suburban,45.0
+SD024,Encanto,"6401 Eider St, San Diego, CA 92114",Park,"Verna Quinn Athletic Field, San Diego, CA 92114",0.6,Residential Neighborhood,Suburban,23.0,Suburban,50.0

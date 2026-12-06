@@ -9,12 +9,19 @@ From the `Walkability_Bikability` project folder, run:
 If dependencies are missing, install them with
 `.venv/bin/python -m pip install -r sponsor_dashboard/requirements.txt` from the project root.
 
-Open the local URL printed by Streamlit. Switch between walking and biking to
+Open the local URL printed by Streamlit. Select San Luis Obispo or San Diego,
+then switch between walking and biking to
 see the route count and full coverage for that mode. Choose a named route
 to see its photo points, then click a green point to open the photo.
 
 The app shares the saved-data loader in `data_collection.py` with the mapping notebook.
 It reads route_data.json and photos under `Test Routes/walking` and `Test Routes/biking`.
+San Diego's 24 walking and 24 biking pairs are sourced from the CSVs in
+`San Diego /Test Routes`. Until their geometry is collected, the dashboard
+shows the planned routes, spreadsheet distances, and a Google Maps directions
+link. To collect San Diego data separately, open `San Diego /San_Diego_Data_Collection.ipynb`
+and run the setup and route collection cells. The dashboard will then display the
+saved San Diego geometry and photos without changing the SLO dataset.
 The dashboard only displays new-format saved routes; it does not read legacy photo folders.
 It does not run the collection pipeline or need a Google
 API key. The map needs internet access for its basemap and map libraries.

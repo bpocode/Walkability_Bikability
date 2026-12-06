@@ -23,7 +23,17 @@ venv/
 /Annotation Sample/
 /Model Results/
 /Lit Reviw/
-/San Diego /
+# San Diego dashboard inputs, collection notebook, and saved route data
+/San Diego /*
+!/San Diego /San_Diego_Data_Collection.ipynb
+!/San Diego /Test Routes/
+/San Diego /Test Routes/*
+!/San Diego /Test Routes/origins_and_destinations_walking.csv
+!/San Diego /Test Routes/origins_and_destinations_biking.csv
+!/San Diego /Test Routes/walking/
+!/San Diego /Test Routes/biking/
+/San Diego /Test Routes/**/*.tmp
+/San Diego /Test Routes/**/*.pdf
 /Model_Testing.ipynb
 /Model_Testing_Parameters.md
 /create_annotation_sample.py

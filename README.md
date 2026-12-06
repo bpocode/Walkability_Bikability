@@ -1,6 +1,6 @@
 # Walkability & Bikability
 
-Collect walking and biking routes in San Luis Obispo, sample street-level
+Collect walking and biking routes in San Luis Obispo and San Diego, sample street-level
 imagery, and visualize the saved routes.
 
 ## Project structure
@@ -8,9 +8,11 @@ imagery, and visualize the saved routes.
 | File or folder | Purpose |
 |---|---|
 | `data_collection.py` | Route collection, image sampling, and shared data loader |
-| `Data_Collection.ipynb` | Collect and save selected routes |
+| `Data_Collection.ipynb` | Collect and save San Luis Obispo routes |
+| `San Diego /San_Diego_Data_Collection.ipynb` | Collect and save San Diego routes |
 | `Test_Route_Maps.ipynb` | Display saved routes on Folium maps |
 | `Test Routes/` | Original route CSVs and newly collected JSON and photos |
+| `San Diego /Test Routes/` | San Diego route CSVs, saved JSON, and photos |
 | `sponsor_dashboard/` | Streamlit dashboard |
 | `sponsor_dashboard/requirements.txt` | Python dependencies for collection and the dashboard |
 
@@ -22,6 +24,8 @@ imagery, and visualize the saved routes.
    Run the separate image cells only when ready to collect photos. Run All includes images.
    Live API requests can incur charges.
 4. Open `Test_Route_Maps.ipynb` to view saved data without collection API calls.
+5. For San Diego, open its dedicated notebook instead. Route collection and image
+   collection save separately from SLO; image calls are commented out by default.
 
 | Setting | Walking | Biking |
 |---|---|---|
@@ -37,7 +41,8 @@ From the project directory:
 .venv/bin/python -m streamlit run sponsor_dashboard/app.py
 ```
 
-Open http://localhost:8501. The dashboard displays only new-format saved routes.
+Open http://localhost:8501. Select the city and travel mode. The dashboard displays
+new-format saved routes and their photos, without making collection API calls.
 
 ## Verification
 

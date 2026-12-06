@@ -1,7 +1,9 @@
 import base64
+import csv
 import sys
 from html import escape
 from pathlib import Path
+from urllib.parse import urlencode
 
 import altair as alt
 import folium
@@ -19,6 +21,13 @@ from data_collection import (MODE_SETTINGS, IMAGE_SETTINGS, TURN_THRESHOLD_DEGRE
 MAP_HEIGHT = 700
 METERS_PER_MILE = 1609.344
 METERS_PER_FOOT = 0.3048
+SAN_DIEGO = PROJECT / "San Diego "
+CITY_COLORS = dict(NEIGHBORHOOD_COLORS, **{
+    "College Area": "blue", "Mid-City: Eastern Area": "purple",
+    "Mid-City: City Heights": "orange", "North Park": "green",
+    "Pacific Beach": "cadetblue", "Downtown": "darkred",
+    "La Jolla": "darkgreen", "Encanto": "brown",
+})
 
 route_map_component = st.components.v2.component(
     "route_point_map",
@@ -30,7 +39,23 @@ route_map_component = st.components.v2.component(
 def route_distance_miles(route):
     """Use the saved route distance."""
     distance = route.get("distance_meters")
-    return distance / METERS_PER_MILE if distance is not None else None
+    return distance / METERS_PER_MILE if distance is not None else route.get("distance_miles")
+
+
+def load_city_routes(city, mode):
+    if city == "San Luis Obispo":
+        return load_saved_routes(mode, PROJECT, include_legacy=False)
+    saved = load_saved_routes(mode, SAN_DIEGO, include_legacy=False)
+    source = SAN_DIEGO / "Test Routes" / f"origins_and_destinations_{mode.lower()}.csv"
+    with source.open(newline="", encoding="utf-8") as file:
+        return {
+            row["route_id"]: saved.get(row["route_id"], {
+                **row, "origin_address": row["origin"],
+                "destination_address": row["destination"],
+                "distance_miles": float(row["distance_miles"]),
+                "route_points": [], "image_points": [],
+            }) for row in csv.DictReader(file)
+        }
 
 
 def route_label(name, miles):
@@ -46,9 +71,11 @@ def show_map(routes, labels, neighborhoods, selected_route, mode):
     bounds = []
     for route_id, route in visible_routes.items():
         geometry = route["route_points"]
+        if not geometry:
+            continue
         bounds.extend(geometry)
         neighborhood = neighborhoods[route_id]
-        color = NEIGHBORHOOD_COLORS.get(neighborhood, "gray")
+        color = CITY_COLORS.get(neighborhood, "gray")
         route_line = folium.PolyLine(
             geometry, color=color, weight=6, opacity=0.9, tooltip=escape(labels[route_id])
         ).add_to(route_map)
@@ -57,6 +84,9 @@ def show_map(routes, labels, neighborhoods, selected_route, mode):
             attributes={"fill": color, "font-size": "20", "pointer-events": "none"},
         ).add_to(route_map)
 
+    if not bounds:
+        st.info("Route geometry has not been collected yet. Select a route to see its addresses and open directions in Google Maps.")
+        return None
     route_map.fit_bounds(bounds)
     if selected_route is None:
         html(route_map.get_root().render(), height=MAP_HEIGHT)
@@ -259,9 +289,16 @@ Endpoints and elevations at each sampled point are included. No wider fallback s
 if "selected_route" not in st.session_state:
     select_route()
 
-mode = st.radio("Travel mode", ["Walking", "Biking"], horizontal=True, on_change=select_route)
-routes = load_saved_routes(mode, PROJECT, include_legacy=False)
-st.metric("Routes mapped", len(routes))
+city_column, mode_column = st.columns(2)
+with city_column:
+    city = st.radio("City", ["San Luis Obispo", "San Diego"], horizontal=True, on_change=select_route)
+with mode_column:
+    mode = st.radio("Travel mode", ["Walking", "Biking"], horizontal=True, on_change=select_route)
+routes = load_city_routes(city, mode)
+mapped_count = sum(bool(route.get("route_points")) for route in routes.values())
+st.metric("Routes mapped", mapped_count)
+if city == "San Diego":
+    st.caption(f"{len(routes)} planned routes · {mapped_count} collected. Distances for uncollected routes are from the supplied spreadsheet.")
 if not routes:
     st.info(f"No new {mode.lower()} routes have been collected yet. Run the {mode.lower()} collection cell in Data_Collection.ipynb to populate this dashboard.")
     st.stop()
@@ -271,7 +308,8 @@ neighborhoods = {
     for route_id, route in routes.items()
 }
 names = {
-    route_id: f'{neighborhoods[route_id]} to {route["destination_name"]}'
+    route_id: (f'{route_id} · {neighborhoods[route_id]} to {route["destination_name"]}'
+               if city == "San Diego" else f'{neighborhoods[route_id]} to {route["destination_name"]}')
     for route_id, route in routes.items()
 }
 distances = {route_id: route_distance_miles(route) for route_id, route in routes.items()}
@@ -300,6 +338,16 @@ with details_column:
         show_route_table(names, distances, selected_route, list_height)
         if selected_route is not None:
             route = routes[selected_route]
+            if city == "San Diego":
+                st.write(f'**Origin:** {route["origin_address"]}')
+                st.write(f'**Destination:** {route["destination_address"]}')
+                params = urlencode({"api": 1, "origin": route["origin_address"],
+                                    "destination": route["destination_address"],
+                                    "travelmode": "walking" if mode == "Walking" else "bicycling"})
+                st.link_button("Open directions in Google Maps", f"https://www.google.com/maps/dir/?{params}")
+            if not route.get("route_points"):
+                st.caption("Route geometry, photos, and elevation data are not yet collected.")
+                st.stop()
             settings = route.get("settings", {})
             spacing = settings.get("spacing_feet")
             offset = settings.get("heading_offset_degrees")
