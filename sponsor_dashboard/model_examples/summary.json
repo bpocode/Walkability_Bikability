@@ -1,0 +1,36 @@
+{
+  "examples": {
+    "A024": {
+      "sample_id": "A024",
+      "assignment": "member_3",
+      "mode": "walking",
+      "route_id": "R007",
+      "neighborhood": "Foothill",
+      "source_image": "Test Routes/walking/1111 Foothill Blvd, San Luis Obispo, CA 93405 - 1 Grand Ave Building 35, San Luis Obispo, CA 93401/0042_35.302062_-120.664578_heading-93.82_2016-02.jpg",
+      "sha256": "44cc5f985531492dbf5fde08763fc2e6b265aabdd472faee321dc611ef177f0e",
+      "labels": [
+        "streetlight",
+        "pedestrian",
+        "crosswalk"
+      ]
+    },
+    "A200": {
+      "sample_id": "A200",
+      "assignment": "member_2",
+      "mode": "biking",
+      "route_id": "R027",
+      "neighborhood": "Mojo",
+      "source_image": "Test Routes/biking/1239 Foothill Blvd, San Luis Obispo, CA 93405 - 900 Southwood Dr, San Luis Obispo, CA 93401/0080_35.271835_-120.644131_heading-158.61_2025-09.jpg",
+      "sha256": "6fbf8793d37ac171ea500952ce54186b7ab79f76fe1783958bc91780627f4c3d",
+      "labels": [
+        "car",
+        "streetlight",
+        "curb ramp",
+        "pedestrian"
+      ]
+    }
+  },
+  "boxes": 1093,
+  "images_with_boxes": 195,
+  "confidence": 0.4588026406289456
+}

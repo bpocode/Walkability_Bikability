@@ -15,8 +15,10 @@ from streamlit.components.v1 import html
 
 PROJECT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from data_collection import (MODE_SETTINGS, IMAGE_SETTINGS, TURN_THRESHOLD_DEGREES,
                              NEIGHBORHOOD_COLORS, load_saved_routes)
+
 
 MAP_HEIGHT = 700
 METERS_PER_MILE = 1609.344
@@ -254,37 +256,40 @@ def show_route_table(names, distances, selected_route, height):
 
 st.set_page_config(page_title="Walkability & Bikability", layout="wide")
 st.title("Walkability & Bikability")
+page = st.sidebar.radio("Dashboard", ["Saved routes", "Model testing"])
+if page == "Model testing":
+    from model_testing import show_model_testing
+
+    show_model_testing(PROJECT)
+    st.stop()
 
 last_update, current_status, next_milestone = st.columns(3)
 with last_update:
     st.subheader("Last update")
     st.markdown(
-        "**Completed:**\n\n"
-        "- Added the San Diego routes provided by SDSU to the project dashboard.\n"
-        "- Reviewed several aerial imagery sources that could help estimate sidewalk "
-        "and bike-path widths in San Luis Obispo and San Diego.\n"
-        "- Began reviewing the SDSU place-type dataset to understand how it could "
-        "support comparisons across different geographic areas."
+        "- Tested three models on 200 San Luis Obispo photos.\n"
+        "- Added side-by-side examples to **Model testing**."
     )
 with current_status:
     st.subheader("Current status")
     st.markdown(
-        "**Aerial imagery options being considered:**\n\n"
+        "- The models flagged sidewalks, bike lanes and crossings.\n"
+        "- Accuracy is still unknown."
+    )
+with next_milestone:
+    st.subheader("Next milestone")
+    st.markdown(
+        "- Label 10 shared photos, then the remaining 190.\n"
+        "- Compare predictions with the labels to measure accuracy."
+    )
+
+with st.expander("Aerial imagery sources"):
+    st.markdown(
         "- [California statewide imagery](https://lab.data.ca.gov/dataset/hexagon-hxgn-imagery-extents-california)\n"
         "- [SANDAG imagery](https://www.sandag.org/data-and-research/geographic-information-systems)\n"
         "- [SLO County imagery](https://www.slocounty.ca.gov/departments/information-technology/services/gis-services/gis-aerial-imagery)\n"
         "- [USDA NAIP imagery](https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer)"
     )
-with next_milestone:
-    st.subheader("Next milestone")
-    st.markdown(
-        "**Next steps:**\n\n"
-        "- Continue evaluating the available aerial imagery sources.\n"
-        "- Test vision-language models on our images.\n"
-        "- Begin annotating the image dataset.\n"
-        "- Continue exploring how the SDSU datasets can support the project's analysis."
-    )
-
 with st.expander("Route & image collection parameters", expanded=True):
     walking, biking = MODE_SETTINGS["walking"], MODE_SETTINGS["biking"]
     st.markdown(f"""
